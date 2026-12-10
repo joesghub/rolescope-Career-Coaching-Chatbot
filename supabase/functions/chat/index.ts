@@ -1,4 +1,4 @@
-// Rolescope — chat Edge Function (the service layer / ADR-0001)
+// RoleScope — chat Edge Function (the service layer / ADR-0001)
 //
 // Three jobs, in order:
 //   1. RETRIEVE — run the full-text search (search_occupations) in Postgres
@@ -59,7 +59,7 @@ Deno.serve(async (req) => {
 
     // 2. GROUND — the model only ever sees these retrieved rows.
     const system = [
-      "You are Rolescope, a career-coaching assistant.",
+      "You are RoleScope, a career-coaching assistant.",
       "Answer ONLY using the O*NET records in the CONTEXT below.",
       "Do not use any outside knowledge. If the CONTEXT does not contain the answer,",
       "say you don't have that information rather than guessing.",

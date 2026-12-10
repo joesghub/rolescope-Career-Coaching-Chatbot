@@ -93,7 +93,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>Rolescope</h1>
+        <h1>RoleScope</h1>
         <p>Career answers grounded only in the U.S. O*NET occupational database.</p>
       </header>
 
