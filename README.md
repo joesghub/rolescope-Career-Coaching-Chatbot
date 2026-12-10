@@ -10,6 +10,32 @@ U.S. Department of Labor [O*NET dataset](https://www.onetcenter.org/database.htm
 or the model's own general knowledge, and it says so when an answer isn't in the data
 instead of guessing.
 
+## See it in action
+
+<p align="center">
+  <img src="docs/screenshots/01-ask.jpg" alt="RoleScope start screen with example career questions" width="90%" />
+</p>
+
+<p align="center">
+  <em>Ask about any occupation, or start from an example.</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/02-answer.jpg" alt="RoleScope answering what a registered nurse does, citing O*NET occupations" width="90%" />
+</p>
+
+<p align="center">
+  <em>An answer grounded in O*NET, with the occupations it drew from cited as sources.</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/03-refusal.jpg" alt="RoleScope refusing a nurse-salary question while still citing the matched nursing roles" width="90%" />
+</p>
+
+<p align="center">
+  <em>Grounding in action: RoleScope finds the right roles but refuses when the data has no answer, rather than guessing.</em>
+</p>
+
 ## Architecture
 
 ```
