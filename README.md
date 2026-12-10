@@ -2,7 +2,7 @@
 
 > AI Development Residency — Week 7 — Career Coaching Chatbot
 
-**🔗 Live demo:** <https://rolescope-neon.vercel.app>
+**🔗 Live demo:** <https://rolescope-careers.vercel.app>
 
 **RoleScope** is a **career-coaching chatbot** that answers questions about careers using **only** the
 U.S. Department of Labor [O*NET dataset](https://www.onetcenter.org/database.html) — a
