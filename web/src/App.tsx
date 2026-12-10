@@ -93,8 +93,8 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>RoleScope</h1>
-        <p>Career answers grounded only in the U.S. O*NET occupational database.</p>
+        <img className="logo" src="/rolescope-logo.png" alt="RoleScope" />
+        <p>Career answers grounded only in U.S. Department of Labor O*NET data.</p>
       </header>
 
       <main className="chat">
