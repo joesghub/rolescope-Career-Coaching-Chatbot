@@ -92,16 +92,26 @@ export default function App() {
 
   return (
     <div className="app">
-      <header className="header">
-        <img className="logo" src="/rolescope-logo.png" alt="RoleScope" />
-        <p>Career answers grounded only in U.S. Department of Labor O*NET data.</p>
-      </header>
+      {messages.length > 0 && (
+        <header className="header">
+          <img className="logo" src="/rolescope-logo.png" alt="RoleScope" />
+        </header>
+      )}
 
       <main className="chat">
         {messages.length === 0 && (
-          <div className="empty">
-            <p>Ask about an occupation — its tasks, skills, or the preparation it needs.</p>
+          <div className="landing">
+            <img className="landing-logo" src="/rolescope-logo.png" alt="RoleScope" />
+            <h2>Career answers you can trust</h2>
+            <p className="how">
+              Ask about any occupation and RoleScope answers only from the U.S.
+              Department of Labor's O*NET database, the official source. Ask what a
+              role does day to day, the skills it takes, and how people prepare for
+              it. Every answer cites the occupations it drew from, and when O*NET
+              doesn't cover your question, RoleScope says so instead of guessing.
+            </p>
             <div className="examples">
+              <div className="ex-label">Try one</div>
               {EXAMPLES.map((ex) => (
                 <button key={ex} onClick={() => ask(ex)} className="example">
                   {ex}
