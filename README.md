@@ -1,5 +1,6 @@
 # RoleScope
 
+![RoleScope Logo](web/public/rolescope-logo.png)
 > AI Development Residency — Week 7 — Career Coaching Chatbot
 
 **🔗 Live demo:** <https://rolescope-careers.vercel.app>
